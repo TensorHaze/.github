@@ -2,6 +2,14 @@
 
 Things we made because we couldn’t leave a question alone.
 
-We explore ideas, build tools, and learn by making.
+TensorHaze is a home for exploring ideas, building useful tools, and making technical subjects easier to understand.
 
-[Visit tensorhaze.com](https://tensorhaze.com)
+### What we explore
+
+**Research and studies** · Questions worth following further  
+**Tools and experiments** · Ideas turned into things to use  
+**Notes and writing** · What we learn along the way
+
+---
+
+[Explore TensorHaze →](https://tensorhaze.com)
